@@ -1,0 +1,8 @@
+{
+  "name": "Resilience AI: AI Addiction Recovery Companion",
+  "description": "A comprehensive AI-powered application designed to support users on their journey to overcome addiction. It offers a suite of tools including an AI companion chatbot, guided journaling, goal setting, real-time voice support, and creative outlets to foster a positive mindset and provide immediate help during cravings.",
+  "requestFramePermissions": [
+    "microphone",
+    "geolocation"
+  ]
+}
